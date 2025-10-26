@@ -151,6 +151,38 @@ export const blocks: Registry["items"] = [
     categories: ["agents"],
   },
   {
+    name: "voice-chat-com-ai",
+    description: "Voice chat with real-time transcription powered by COM AI TEAM",
+    type: "registry:block",
+    registryDependencies: [
+      "https://ui.elevenlabs.io/r/orb.json",
+      "https://ui.elevenlabs.io/r/shimmering-text.json",
+      "button",
+      "card",
+      "https://ui.elevenlabs.io/r/message.json",
+      "https://ui.elevenlabs.io/r/response.json",
+      "https://ui.elevenlabs.io/r/conversation.json",
+      "scroll-area",
+      "tooltip",
+      "input",
+    ],
+    dependencies: ["@elevenlabs/react"],
+    files: [
+      {
+        path: "blocks/voice-chat-com-ai/page.tsx",
+        type: "registry:page",
+        target: "app/voice-chat-com-ai/page.tsx",
+      },
+    ],
+    meta: {
+      iframeHeight: "800px",
+      container:
+        "w-full bg-surface min-h-svh flex px-4 py-12 items-center md:py-20 justify-center min-w-0",
+      mobile: "component",
+    },
+    categories: ["agents"],
+  },
+  {
     name: "music-player-01",
     description: "Music player with playlist",
     type: "registry:block",
